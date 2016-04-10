@@ -28,3 +28,7 @@ Darunter befinden sich dann verschiedene Unterteilungen (jeweils durch Icons gek
 
 Hier der dazugehörige Sketch:
 ![activity_add_new_task](https://cloud.githubusercontent.com/assets/7032914/14410748/85d61508-ff36-11e5-8ee2-d5b61edb2904.jpg)
+
+Und hier noch ein Screenshot von der offiziellen Google Calendar "Neuer Termin" Activity:
+
+![screenshot_20160410-161706](https://cloud.githubusercontent.com/assets/7032914/14410844/1a567f0e-ff39-11e5-88c4-665282895918.png)
