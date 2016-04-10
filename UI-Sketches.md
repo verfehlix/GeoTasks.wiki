@@ -1,7 +1,7 @@
 # UI Sketches
 
-### Main Activity (List View)
-Die Main Activity hat oben die normale Status Bar mit dem App Titel + Hamburger Menu links, das beim klicken (oder vom Rand reinwischen) ausfährt. 
+### Task List Activity 
+Die Task List Activity hat oben die normale Status Bar mit dem App Titel + Hamburger Menu links, das beim klicken (oder vom Rand reinwischen) ausfährt. 
 
 Man hat eine normale Liste mit den Tasks, beim Drücken dieser kommt man in die Detail-Ansicht eines Tasks. 
 
@@ -13,7 +13,7 @@ Hier ein kurzer Sketch wie ich mir das vorgestellt hab:
 ![activity_task_list](https://cloud.githubusercontent.com/assets/7032914/14410747/85c5fdbc-ff36-11e5-9f85-81ef47b7886a.jpg)
 
 
-### Add New Task
+### Add New Task Activity
 Die Add New Task Activity ist der offiziellen Google Calendar "Neuer Termin" Activity nachempfunden, da ich die eigentlich ziemlich nice und einfach zu bedienen finde. 
 
 Die Status Bar ist sozusagen zwei zeilig, man hat ganz oben einen _Back _und einen _Speichern _Button, darunter eine Eingabe Box für den Titel des Tasks. 
