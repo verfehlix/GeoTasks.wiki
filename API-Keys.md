@@ -1,2 +1,5 @@
 Google Places:
-`AIzaSyBkebJ3QgN738C2s-cFGF9txpkmbjNR8Qc`
+` AIzaSyBkTpJtEbZQavfl8E_XPPYDrEi93L77Wwk `
+
+Google Maps:
+` AIzaSyAIHw5kaMu5cQDpqJXplmg6X5_PMOHQUqw `
